@@ -68,5 +68,8 @@ predicts the moment it reaches the zone centre and clicks then.
 - **Start / Stop hotkey:** default **F6**, changeable in the UI.
 - Timing uses Windows' 1 ms timer resolution and a high-precision clock, so intervals are accurate to about 1 ms.
 
+## License
+[MIT](LICENSE)
+
 ## Disclaimer
 Use at your own risk and respect the game's rules and your co-op partners. This project is not affiliated with the game's developers.
